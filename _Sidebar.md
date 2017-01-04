@@ -1,5 +1,5 @@
 * Introduction
-* What is CTAP?
+* [What is CTAP?](Whatis)
 * How to use the CTAP Tools?
   * The system interface
   * Corpus Manager
