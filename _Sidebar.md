@@ -3,6 +3,7 @@
 * How to use the CTAP Tools?
   * [The system interface](Interface)
   * [Corpus Manager](CorpusManager)
+    * [Corpus Text Manager](CorpusTextManager)
   * [Feature Selector](FeatureSelector)
   * [Analysis Generator](AnalysisGenerator)
   * [Result Visualizer](ResultVisualizer)
