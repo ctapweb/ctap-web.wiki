@@ -10,6 +10,8 @@ result visualization purposes.
 press the `Add Folder` button. The new folder will be shown in the folder list
 above. 
 
+![Corpus folder panel screen shot](img/corpus_folder_ss.png)
+
 **To delete a folder**, simply press the trash icon button on the same line as the
 folder name.
 
@@ -21,7 +23,7 @@ Managing corpora is easy with the three panel shown below: Corpus Operations, Li
 
 ![Corpus Manager Screenshot](img/corpus_manager_ss.png)
 
-To add a new corpus, press the blue `New Corpus` button in the Corpus
+**To add a new corpus**, press the blue `New Corpus` button in the Corpus
 Operations panel. The Corpus Details panel would be shown on the right of the
 page. Select the folder in which you want the corpus to go and give it a name
 and an optional description. Press `Save` to create the new corpus. 
@@ -43,6 +45,6 @@ item chooses it for batch operation. Clicking the red `Delete Selected` button
 in the `Corpus Operations` panel would delete the selected corpora.
 
 **To manage the texts in a corpus**, click the `Open` icon button on the
-corresponding corpus row. This opens the Corpus Text Manager where you can
+corresponding corpus row. This opens the [Corpus Text Manager](CorpusTextManager) where you can
 manage the texts included in the corpus.
 
