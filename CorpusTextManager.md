@@ -5,10 +5,22 @@ change, or delete texts from a corpus. They can also label texts with tags,
 which also group texts based on their tags when the analysis results are
 visualized.
 
-**To add a new tag**, enter a unique tag name in the text box from the *Tags*
-panel. Then click the *New* button to add it to the tag list. 
+## Basic Text Operations
 
-![Tags panel screen shot](img/tags_panel_ss.png)
+![Text manager screen shot](img/text_manager_ss.png)
+
+**To add a text to the corpus**, there are two options given in the *Text Operations* panel. You can either click on *New Text* to specify a text's title, its tag (see below on how to add new tags) and its content within the platform, or you can upload an existing text by using the *import* option. To import a text you can either use the *Add files* button to choose one or more files, or you can drag and drop selected files.
+
+**To export the corpus**, you can click on *Export* and decide whether to paste all texts into one file or to generate a zip file containing multiple files (i.e., one file per text).
+
+**To delete or edit texts**, click on the button in the *Edit* or *Delete* column of the corresponding line in the list of texts. You can also delete multiple texts at once by selecting them and using the *Delete Selected* button in the *Text Operations* panel.
+
+
+## Grouping Texts Using Tags
+![Tags panel screen shot](img/tags_panel_ss.png "Tags Panel")
+
+**To add a new tag**, enter a unique tag name in the text box from the *Tags*
+panel. Then click the *New* button to add it to the tag list.
 
 **To change a tag name**, click on the tag from the tag list. The name of the
 selected tag would be shown in the text box. Edit the tag name then press the
@@ -26,5 +38,4 @@ will need to click the *Show All* button on the *Text Operations* panel to show
 all texts in the working corpus. Then you can select the texts to be tagged.
 
 
-![Text manager screen shot](img/text_manager_ss.png)
 
